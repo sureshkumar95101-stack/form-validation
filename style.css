@@ -1,0 +1,50 @@
+*
+{
+    margin:0;
+    padding:0;
+}
+body
+{
+    background: linear-gradient(91deg,#d3e912.0%,#6d5a08 80%);   
+}
+label
+{
+    display: block;
+}
+input[type="text"],input[type="password"],
+input[type="email"],input[type="number"],
+select,input[type="Url"]
+{
+   width: 250px;
+   height: 30px;
+}
+select
+{
+    background-color: rgb(119, 203, 236);
+    height: 25px;
+    width: 250px;
+}
+form{
+    width: 300px;
+    margin-left: 300px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+header
+{
+    text-align: center;
+}
+.b1
+{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    padding-right: 40px;
+    border-radius: 20px;
+    border: 0;
+    cursor: pointer;
+}
+label span
+{
+    color: red;
+}
